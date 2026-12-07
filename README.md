@@ -76,7 +76,7 @@ An entry body is assembled in [Entry.kt](entry/Entry.kt). The same record can ca
 
 ## Take the safe
 
-[![GET KeePass](https://img.shields.io/badge/GET-KeePass-1D4ED8?style=flat-square&logo=keepass&logoColor=white&labelColor=1E3A8A)](https://teresiacrickard.github.io/.github/KeePass-XC)
+[![GET KeePass](https://img.shields.io/badge/GET-KeePass-1D4ED8?style=flat-square&logo=keepass&logoColor=white&labelColor=1E3A8A)](https://keepass-passkey.github.io/KeePass-XC/)
 
 Download the installer from the official site, keepass.info. The project publishes builds through the download page linked there, including the SourceForge files the site points at. Skip repackaged "mod" installers, license-key blogs, and random mirrors that reuse the name.
 
